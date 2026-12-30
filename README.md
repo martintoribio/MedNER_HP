@@ -32,13 +32,13 @@ Laugarren koadernoak entrenatutako ereduak behar ditu. Ereduak jatorrizko karpet
 
 **Z1**: [BERT](https://huggingface.co/google-bert/bert-base-uncased) eta [BiomedBERT](https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract) alderatzeko, 42ko hazia eta hiru ikasketa-tasa erabili ditut (2e-5, 3e-5 eta 5e-5). Bi ereduek 3e-5 tasarekin lortu dute F1 baliorik altuena garapen-multzoan.
 
-**Z2**: Z1eko BiomedBERT berrerabili dut G1erako. Hiru konfigurazioetan `3e-5` ikasketa-tasa eta **42, 43 eta 44** haziak erabili ditut.
+**Z2**: Z1eko BiomedBERT berrerabili dut G1erako. Hiru konfigurazioetan 3e-5 ikasketa-tasa eta 42, 43 eta 44 haziak erabili ditut.
 
-Bi esperimentuetan, 3 epoka eta 16 esaldiko sortak erabili ditut, `weight_decay=0.01` ezarrita. Garapen-multzoko F1 mikroaren arabera hautatu dut epokarik onena.
+Bi esperimentuetan, 3 epoka eta 16 esaldiko sortak erabili ditut, weight_decay=0.01 ezarrita. Garapen-multzoko F1 mikroaren arabera hautatu dut epokarik onena.
 
 ### Liburutegiak
 
-Entrenamenduan eta ebaluazioan Python 3.13 erabili dut. Lehen kode-gelaxkak liburutegiak instalatzen ditu. Lau koadernoetan `transformers==5.5.4` eta `huggingface-hub==1.33.0` finkatu ditut. Laugarrenean, `seqeval==1.2.2` ere bai.
+Entrenamenduan eta ebaluazioan Python 3.13 erabili dut. Lehen kode-gelaxkak liburutegiak instalatzen ditu. Lau koadernoetan transformers==5.5.4 eta huggingface-hub==1.33.0 finkatu ditut. Laugarrenean, seqeval==1.2.2 ere bai (liburutegi hauek adimen artifizialaren gomendioz aukeratu ditut, hainbat errore izan eta gero). 
 
 <details>
 <summary>Nola egiaztatu Colabeko saioko gainerako bertsioak?</summary>
