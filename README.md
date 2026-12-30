@@ -54,8 +54,8 @@ Z1ean, 42ko haziarekin, BiomedBERTek **72,69** F1 puntu lortu ditu test multzoan
 
 | Sistema | Entrenamenduko etiketak | F1 jatorrizko etiketekin | F1 mugak soilik ebaluatuta (MED) |
 |---|---|---:|---:|
-| G1 | MED klase bakarra | 72,42 ± 0,24 | **72,42 ± 0,24** |
-| G2 | UMLSko 15 talde semantikoak | 61,90 ± 0,11 | 71,78 ± 0,15 |
-| G3 | UMLSko mota semantikoak eta `UnknownType` | 55,42 ± 0,15 | 71,07 ± 0,17 |
+| G1 | MED klase bakarra | 72,42 | 72,42 |
+| G2 | UMLSko 15 talde semantikoak | 61,90 | 71,78 |
+| G3 | UMLSko mota semantikoak eta UnknownType | 55,42 | 71,07 |
 
-Mugak soilik ebaluatzean, hiru sistemak 70.274 aipamen berberekin alderatu ditut. **G1ek lortu du emaitzarik onena hiru hazietan.** Klase bakoitzeko neurriak `results/final/` karpetako `*_klaseak.csv` fitxategietan daude, eta hiru hazien laburpena `hazien_laburpena.csv` fitxategian.
+Mugak soilik ebaluatzean, hiru sistemak 70.274 aipamen berberekin alderatu ditut. G1ek lortu du emaitzarik onena hiru hazietan. Klase bakoitzeko neurriak results/final/ karpetako *_klaseak.csv fitxategietan daude, eta hiru hazien laburpena hazien_laburpena.csv fitxategian.
