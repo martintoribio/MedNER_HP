@@ -4,16 +4,14 @@
 
 ## Exekuzio-ordena
 
-**Emaitzak ikusteko**, nahikoa da koadernoak GitHuben irekitzea. Taulak eta grafikoak gordeta daude.
+Emaitzak ikusteko, nahikoa da koadernoak GitHuben irekitzea. Taulak eta grafikoak gordeta daude.
 
-**Esperimentuak errepikatzeko**, ireki koadernoak Google Colaben eta erabili Google Driveko kontu bera lauretako fitxategiak gordetzeko. Lehen koadernorako CPUa nahikoa da. Gainerakoetan, hautatu **NVIDIA T4 GPUa**. Exekutatu koadernoak ordena honetan eta bakoitzeko gelaxkak goitik behera.
+Esperimentuak errepikatzeko, ireki koadernoak Google Colaben eta erabili Google Driveko kontu bera lauretako fitxategiak gordetzeko. Lehen koadernorako CPUa nahikoa da. Gainerakoetan, GPUa beharrezkoa da.
 
-| Urratsa | Koadernoa | Eginkizuna |
-|---|---|---|
-| 1 | `1_data_preparation.ipynb` | Corpusa deskargatu, banaketa ofiziala egiaztatu eta BIO etiketak prestatu. |
-| 2 | `2_Z1_training.ipynb` | BERT eta BiomedBERT doitu, konfigurazio onenak hautatu eta G1 beste bi hazirekin entrenatu. |
-| 3 | `3_Z2_training.ipynb` | [SemGroups.txt](https://www.nlm.nih.gov/research/umls/knowledge_sources/semantic_network/SemGroups.txt) erabiliz UMLSko motak taldekatu eta G2 eta G3 entrenatu. |
-| 4 | `4_final_evaluation.ipynb` | Test multzoko emaitzak alderatu, grafikoak sortu eta erroreak eskuz aztertu. |
+1: `1_data_preparation.ipynb` -> Corpusa deskargatu eta BIO etiketak prestatu.
+2: `2_Z1_training.ipynb` -> BERT eta BiomedBERT doitu, konfigurazio onenak hautatu eta G1 beste bi hazirekin entrenatu.
+3: `3_Z2_training.ipynb` -> [SemGroups.txt](https://www.nlm.nih.gov/research/umls/knowledge_sources/semantic_network/SemGroups.txt) erabiliz UMLSko motak taldekatu eta G2 eta G3 entrenatu.
+4: `4_final_evaluation.ipynb` -> Test multzoko emaitzak alderatu, grafikoak sortu eta erroreak eskuz aztertu.
 
 ### Google Driveko karpetak
 
