@@ -8,23 +8,23 @@ Emaitzak ikusteko, nahikoa da koadernoak GitHuben irekitzea. Taulak eta grafikoa
 
 Esperimentuak errepikatzeko, ireki koadernoak Google Colaben eta erabili Google Driveko kontu bera lauretako fitxategiak gordetzeko. Lehen koadernorako CPUa nahikoa da. Gainerakoetan, GPUa beharrezkoa da.
 
-1: `1_data_preparation.ipynb` -> Corpusa deskargatu eta BIO etiketak prestatu.
+1: 1_data_preparation.ipynb -> Corpusa deskargatu eta BIO etiketak prestatu.
 
-2: `2_Z1_training.ipynb` -> BERT eta BiomedBERT doitu, konfigurazio onenak hautatu eta G1 beste bi hazirekin entrenatu.
+2: 2_Z1_training.ipynb -> BERT eta BiomedBERT doitu, konfigurazio onenak hautatu eta G1 beste bi hazirekin entrenatu.
 
-3: `3_Z2_training.ipynb` -> [SemGroups.txt](https://www.nlm.nih.gov/research/umls/knowledge_sources/semantic_network/SemGroups.txt) erabiliz UMLSko motak taldekatu eta G2 eta G3 entrenatu.
+3: 3_Z2_training.ipynb -> [SemGroups.txt](https://www.nlm.nih.gov/research/umls/knowledge_sources/semantic_network/SemGroups.txt) erabiliz UMLSko motak taldekatu eta G2 eta G3 entrenatu.
 
-4: `4_final_evaluation.ipynb` -> Test multzoko emaitzak alderatu, grafikoak sortu eta erroreak eskuz aztertu.
+4: 4_final_evaluation.ipynb -> Test multzoko emaitzak alderatu, grafikoak sortu eta erroreak eskuz aztertu.
 
 ### Google Driveko karpetak
 
 Colabi Google Drive erabiltzeko baimena eman behar da. Lau koadernoek, nire kasuan, karpeta hau erabiltzen dute:
 /content/drive/MyDrive/Colab Notebooks/HP/Trabajo MedNER/
 
-- `data/` · Lehen koadernoak prestatutako datuak.
-- `models/Z1/` eta `models/Z2/` · Entrenatutako ereduak eta tokenizatzaileak.
-- `results/Z1/` eta `results/Z2/` · Epoch bakoitzeko neurriak eta hautatutako ereduen kokapenak.
-- `results/final/` · Test multzoko emaitzak, iragarpenak, grafikoak eta eskuzko anotazioak.
+- data/ · Lehen koadernoak prestatutako datuak.
+- models/Z1/ eta models/Z2/ · Entrenatutako ereduak eta tokenizatzaileak.
+- results/Z1/ eta results/Z2/ · Epoch bakoitzeko neurriak eta hautatutako ereduen kokapenak.
+- results/final/ · Test multzoko emaitzak, iragarpenak, grafikoak eta eskuzko anotazioak.
 
 Laugarren koadernoak entrenatutako ereduak behar ditu. Ereduak jatorrizko karpetetan mantendu behar dira, CSV fitxategietako `best_checkpoint` eremuak bide absolutuak gordetzen baititu.
 
