@@ -40,23 +40,13 @@ Bi esperimentuetan, 3 epoka eta 16 esaldiko sortak erabili ditut, weight_decay=0
 
 Entrenamenduan eta ebaluazioan Python 3.13 erabili dut. Lehen kode-gelaxkak liburutegiak instalatzen ditu. Lau koadernoetan transformers==5.5.4 eta huggingface-hub==1.33.0 finkatu ditut. Laugarrenean, seqeval==1.2.2 ere bai (liburutegi hauek adimen artifizialaren gomendioz aukeratu ditut, hainbat errore izan eta gero). 
 
-<details>
-<summary>Nola egiaztatu Colabeko saioko gainerako bertsioak?</summary>
-
-Gainerako bertsioak saioaren arabera alda daitezke. Instalazioaren ondoren, exekutatu komando hau aparteko gelaxka batean.
-
-```python
-!pip list | grep -Ei '^(torch|transformers|huggingface[-_]hub|accelerate|datasets|seqeval|numpy|pandas|matplotlib|jedi) '
-```
-
-</details>
 
 ## Erroreen eskuzko analisia
 
 Laugarren koadernoko 9. atalean 20 errore aukeratu ditut ausaz sistema bakoitzeko (BERT, G1, G2 eta G3), 42ko haziarekin. Guztira, 80 kasu sailkatu ditut.
 
-- **Jatorrizko analisia erreproduzitzeko**, kopiatu betetako `erroreak_eskuz.csv` fitxategia Driveko `results/final/` karpetara 9. atala exekutatu aurretik. Koadernoak dagoeneko sailkatutako kasuak saltatzen ditu.
-- **Iragarpen berriak aztertzeko**, eraman aurreko CSV fitxategia beste karpeta batera 9. atala hasi aurretik. Erabili `p` (muga okerra), `m` (galdutako aipamena), `s` (gehiegizko iragarpena) edo `t` (mota okerra, G2n eta G3n soilik). `q` sakatuta, lana eten eta gero jarrai daiteke.
+- Jatorrizko analisia erreproduzitzeko, kopiatu betetako erroreak_eskuz.csv fitxategia Driveko results/final/ karpetara 9. atala exekutatu aurretik. Koadernoak dagoeneko sailkatutako kasuak saltatzen ditu.
+- Iragarpen berriak aztertzeko, eraman aurreko CSV fitxategia beste karpeta batera 9. atala hasi aurretik. Erabili p (muga okerra), `m` (galdutako aipamena), `s` (gehiegizko iragarpena) edo `t` (mota okerra, G2n eta G3n soilik erabili izan dut). `q` sakatuta, lana eten eta gero jarrai daiteke.
 
 ## Emaitza nagusiak
 
