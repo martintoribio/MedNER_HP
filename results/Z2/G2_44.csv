@@ -1,0 +1,4 @@
+eval_loss,eval_precision,eval_recall,eval_f1,eval_runtime,eval_samples_per_second,eval_steps_per_second,epoch,step,maila,model,lr,seed,batch_size,best,best_checkpoint
+0.5465396046638489,0.6035080121264617,0.59345011640452,0.5984368066192365,17.1597,704.731,44.057,1.0,2312,G2,BiomedBERT,3e-05,44,16,False,/content/drive/MyDrive/Colab Notebooks/HP/Trabajo MedNER/models/Z2/G2_44/checkpoint-6936
+0.550536572933197,0.6054296435780375,0.6344188291408779,0.6195853349138021,17.6908,683.577,42.734,2.0,4624,G2,BiomedBERT,3e-05,44,16,False,/content/drive/MyDrive/Colab Notebooks/HP/Trabajo MedNER/models/Z2/G2_44/checkpoint-6936
+0.568051278591156,0.6143437077131259,0.6315938901822724,0.6228493833382331,18.5235,652.847,40.813,3.0,6936,G2,BiomedBERT,3e-05,44,16,True,/content/drive/MyDrive/Colab Notebooks/HP/Trabajo MedNER/models/Z2/G2_44/checkpoint-6936

@@ -1,0 +1,4 @@
+eval_loss,eval_precision,eval_recall,eval_f1,eval_runtime,eval_samples_per_second,eval_steps_per_second,epoch,step,model,lr,seed,batch_size,best,best_checkpoint
+0.2785409390926361,0.6816338587963585,0.715630991316116,0.6982188295165395,17.998,671.907,42.005,1.0,2312,BERT,5e-05,42,16,False,/content/drive/MyDrive/Colab Notebooks/HP/Trabajo MedNER/models/Z1/BERT_5e-05_42/checkpoint-4624
+0.29188865423202515,0.6935962333986502,0.7185491146949363,0.7058522129285991,18.208,664.16,41.52,2.0,4624,BERT,5e-05,42,16,True,/content/drive/MyDrive/Colab Notebooks/HP/Trabajo MedNER/models/Z1/BERT_5e-05_42/checkpoint-4624
+0.32543009519577026,0.6916279069767441,0.712726965151686,0.7020189397095171,17.7308,682.032,42.638,3.0,6936,BERT,5e-05,42,16,False,/content/drive/MyDrive/Colab Notebooks/HP/Trabajo MedNER/models/Z1/BERT_5e-05_42/checkpoint-4624
