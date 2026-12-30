@@ -46,7 +46,7 @@ Entrenamenduan eta ebaluazioan Python 3.13 erabili dut. Lehen kode-gelaxkak libu
 Laugarren koadernoko 9. atalean 20 errore aukeratu ditut ausaz sistema bakoitzeko (BERT, G1, G2 eta G3), 42ko haziarekin. Guztira, 80 kasu sailkatu ditut.
 
 - Jatorrizko analisia erreproduzitzeko, kopiatu betetako erroreak_eskuz.csv fitxategia Driveko results/final/ karpetara azken notebook-eko 9. atala exekutatu aurretik. Koadernoak dagoeneko sailkatutako kasuak saltatzen ditu.
-- Iragarpen berriak aztertzeko, eraman aurreko CSV fitxategia beste karpeta batera 9. atala hasi aurretik. Erabili p (muga okerra), `m` (galdutako aipamena), `s` (gehiegizko iragarpena) edo `t` (mota okerra, G2n eta G3n soilik erabili izan dut). `q` sakatuta, lana eten eta gero jarrai daiteke.
+- Iragarpen berriak aztertzeko, eraman aurreko CSV fitxategia beste karpeta batera 9. atala hasi aurretik. Erabili p (muga okerra), `m` (galdutako aipamena), `s` (gehiegizko iragarpena) edo `t` (mota okerra, G2n eta G3n soilik erabili izan dut).
 
 ## Emaitza nagusiak
 
