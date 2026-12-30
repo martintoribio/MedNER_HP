@@ -12,7 +12,7 @@ Esperimentuak errepikatzeko, ireki koadernoak Google Colaben eta erabili Google 
 
 2: 2_Z1_training.ipynb -> BERT eta BiomedBERT doitu, konfigurazio onenak hautatu eta G1 beste bi hazirekin entrenatu.
 
-3: 3_Z2_training.ipynb -> [SemGroups.txt](https://www.nlm.nih.gov/research/umls/knowledge_sources/semantic_network/SemGroups.txt) erabiliz UMLSko motak taldekatu eta G2 eta G3 entrenatu.
+3: 3_Z2_training.ipynb -> SemGroups erabiliz UMLSko motak taldekatu eta G2 eta G3 entrenatu.
 
 4: 4_final_evaluation.ipynb -> Test multzoko emaitzak alderatu, grafikoak sortu eta erroreak eskuz aztertu.
 
@@ -30,7 +30,7 @@ Laugarren koadernoak entrenatutako ereduak behar ditu. Ereduak jatorrizko karpet
 
 ## Esperimentuen konfigurazioa
 
-**Z1**: [BERT](https://huggingface.co/google-bert/bert-base-uncased) eta [BiomedBERT](https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract) alderatzeko, 42ko hazia eta hiru ikasketa-tasa erabili ditut (2e-5, 3e-5 eta 5e-5). Bi ereduek 3e-5 tasarekin lortu dute F1 baliorik altuena garapen-multzoan.
+**Z1**: BERT eta BiomedBERT alderatzeko, 42ko hazia eta hiru ikasketa-tasa erabili ditut (2e-5, 3e-5 eta 5e-5). Bi ereduek 3e-5 tasarekin lortu dute F1 baliorik altuena garapen-multzoan.
 
 **Z2**: Z1eko BiomedBERT berrerabili dut G1erako. Hiru konfigurazioetan 3e-5 ikasketa-tasa eta 42, 43 eta 44 haziak erabili ditut.
 
