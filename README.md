@@ -23,7 +23,7 @@ Colabi Google Drive erabiltzeko baimena eman behar da. Lau koadernoek, nire kasu
 
 - `data/` · Lehen koadernoak prestatutako datuak.
 - `models/Z1/` eta `models/Z2/` · Entrenatutako ereduak eta tokenizatzaileak.
-- `results/Z1/` eta `results/Z2/` · Epoka bakoitzeko neurriak eta hautatutako ereduen kokapenak.
+- `results/Z1/` eta `results/Z2/` · Epoch bakoitzeko neurriak eta hautatutako ereduen kokapenak.
 - `results/final/` · Test multzoko emaitzak, iragarpenak, grafikoak eta eskuzko anotazioak.
 
 Laugarren koadernoak entrenatutako ereduak behar ditu. Ereduak jatorrizko karpetetan mantendu behar dira, CSV fitxategietako `best_checkpoint` eremuak bide absolutuak gordetzen baititu.
