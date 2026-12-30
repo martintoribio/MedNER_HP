@@ -2,8 +2,6 @@
 
 **Martin Toribio** · Hizkuntzaren Prozesamendua · 2026–2027
 
-[MedMentions](https://github.com/chanzuckerberg/MedMentions) corpusaren bertsio osoa erabili dut bi galdera aztertzeko. **Z1ean**, zein ereduk detektatzen ditu hobeto aipamen biomedikoak, BERTek ala BiomedBERTek? **Z2n**, etiketa semantiko zehatzagoekin entrenatzeak laguntzen al dio BiomedBERTi aipamenen mugak identifikatzen?
-
 ## Exekuzio-ordena
 
 **Emaitzak ikusteko**, nahikoa da koadernoak GitHuben irekitzea. Taulak eta grafikoak gordeta daude.
